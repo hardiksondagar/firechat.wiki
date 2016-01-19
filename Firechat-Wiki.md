@@ -1,4 +1,4 @@
-# Welcome to Firechat wiki 
+###  Welcome to Firechat wiki 
 
 * Installation
 * Data Structure
