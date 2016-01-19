@@ -9,6 +9,6 @@
 # user-chats
 
 1. modifiedAt
-   last modification time equal to `Firebase.ServerValue.TIMESTAMP`. modifiedAt will update on every message sent.
+last modification time equal to `Firebase.ServerValue.TIMESTAMP`. modifiedAt will update on every message sent.
 2. lastMessage
-   last message of conversation to show in conversation list.
+last message of conversation to show in conversation list.
