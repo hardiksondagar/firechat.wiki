@@ -1,4 +1,4 @@
-# users
+## users
 **This table stores user's profile information and settings.**
 * first_name
   * _type_ **string**
@@ -14,7 +14,7 @@
   * _type_ **boolean**
   * enter to send message setting
 
-# user-chats
+## user-chats
 **This table stores user's chat lists.**
 * modifiedAt
   * _type_ **timestamp**
@@ -25,7 +25,7 @@
   * `{ text:"LAST_MESSAGE_TEXT", type:"LAST_MESSAGE_TYPE }`
   * last message of chat to show in chat list.
 
-# chat-messages
+## chat-messages
 **This table stores chat's messages.**
 * createdAt
   * _type_ **timestamp**
