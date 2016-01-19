@@ -1,19 +1,26 @@
 # users
 **This table stores user's profile information and settings.**
-* first_name - string
-* last_name - string
-* username - string
+* first_name
+  * _type_ **string**
+* last_name
+  * _type_ **string**
+* username
+  * _type_ **string**
   * this field not needed, will be removed in next release
-* email -  string
+* email
+  * _type_ **string**
   * same as auth.email  
-* EnterToSend - boolean 
+* EnterToSend
+  * _type_ **boolean**
   * enter to send message setting
 
 # user-chats
 **This table stores user's chat lists.**
-* modifiedAt  - timestamp
+* modifiedAt
+  * _type_ **timestamp**
   * last modification time equal to `Firebase.ServerValue.TIMESTAMP`.
   * modifiedAt will update on every message sent.
 * lastMessage - Object
+  * _type_ **Object**
   * last message of conversation to show in chat list.
   * 
