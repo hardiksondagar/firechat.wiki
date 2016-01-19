@@ -20,7 +20,26 @@
   * _type_ **timestamp**
   * last modification time equal to `Firebase.ServerValue.TIMESTAMP`.
   * modifiedAt will update on every message sent.
-* lastMessage - Object
+* lastMessage
   * _type_ **Object**
-  * last message of conversation to show in chat list.
-  * 
+  * `{ text:"LAST_MESSAGE_TEXT", type:"LAST_MESSAGE_TYPE }`
+  * last message of chat to show in chat list.
+
+# chat-messages
+**This table stores chat's messages.**
+* createdAt
+  * _type_ **timestamp**
+  * equal to `Firebase.ServerValue.TIMESTAMP`.
+* text
+  * _type_ **string**
+* uid
+  * _type_ **str*ing*
+  * `auth.uid` of sender
+* file
+  * _type_ **Object**
+  * this node stores file
+    * name - file name
+    * payload - file data in base64
+    * size - file size in bytes
+    * type - file mimetype
+
