@@ -29,4 +29,17 @@
     }
  }
 ```
-      
+
+## user-chats
+```
+"$userId": {
+  // I can only read only my chats
+  ".read": "auth != null && auth.uid == $userId ",
+     "$chatId": {
+        // I can write to chat I'm part of
+        ".write": "auth != null && $chatId.contains($userId)"
+      },
+     // Index on modified time to fetch chats order by latest to oldest
+     ".indexOn": ["modifiedAt"]
+ }
+```
